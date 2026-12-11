@@ -31,7 +31,7 @@ Over the past decade I've led product strategy, P&L and growth for mobile and AA
 ---
 
 
-## 🎮 Featured Project
+## 🎮 Projects
 
 ### NIGHTTRACE
 
@@ -49,6 +49,15 @@ I designed, built, balanced, and shipped Nighttrace as an end-to-end game produc
 
 ---
 
+### Ludo Royale
+
+[![Ludo Royale gameplay](https://sakuralabs.vip/assets/v44-gameplay-trailer.webp)](https://ludo-royale-bot-demo.vercel.app/)
+
+Play a match on a 3D Ludo board to earn story stars. Spend them to investigate clues and help King Aurelio find the missing Queen Elara.
+
+[▶ Play Ludo Royale](https://ludo-royale-bot-demo.vercel.app/) · [Explore the game at Sakura Labs](https://sakuralabs.vip/#ludo-royale)
+
 ---
+
 ## Outside work:
 MOBA, RTS and 4X Ethusiast, anime connoisseur, and endlessly curious about the future of games and AI!
