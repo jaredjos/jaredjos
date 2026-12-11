@@ -2,6 +2,8 @@
 
 Gaming Product Leader | Principal PM @ Glance (InMobi) | Ex-Krafton, Nazara  
 
+[Explore my portfolio](https://sakuralabs.vip/jared-portfolio/#work)
+
 I build products at the intersection of:
 
   • Games
