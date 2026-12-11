@@ -33,6 +33,16 @@ Over the past decade I've led product strategy, P&L and growth for mobile and AA
 
 ## 🎮 Projects
 
+### Ludo Royale
+
+[![Ludo Royale gameplay](https://sakuralabs.vip/assets/v44-gameplay-trailer.webp)](https://ludo-royale-bot-demo.vercel.app/)
+
+Play a match on a 3D Ludo board to earn story stars. Spend them to investigate clues and help King Aurelio find the missing Queen Elara.
+
+[▶ Play Ludo Royale](https://ludo-royale-bot-demo.vercel.app/) · [Explore the game at Sakura Labs](https://sakuralabs.vip/#ludo-royale)
+
+---
+
 ### NIGHTTRACE
 
 **Draw the path. Burn the horde.**
@@ -46,16 +56,6 @@ I designed, built, balanced, and shipped Nighttrace as an end-to-end game produc
 **Built with:** `React` · `TypeScript` · `Vite` · `PixiJS` · `PWA`
 
 ### [▶ Play Nighttrace](https://jaredjos.github.io/H5-Games/nighttrace/) · [View Source](https://github.com/jaredjos/H5-Games/tree/main/games/nighttrace) · [Combat Systems Codex](https://jaredjos.github.io/H5-Games/nighttrace/docs/NIGHTTRACE_Combat_Systems_Codex.pdf)
-
----
-
-### Ludo Royale
-
-[![Ludo Royale gameplay](https://sakuralabs.vip/assets/v44-gameplay-trailer.webp)](https://ludo-royale-bot-demo.vercel.app/)
-
-Play a match on a 3D Ludo board to earn story stars. Spend them to investigate clues and help King Aurelio find the missing Queen Elara.
-
-[▶ Play Ludo Royale](https://ludo-royale-bot-demo.vercel.app/) · [Explore the game at Sakura Labs](https://sakuralabs.vip/#ludo-royale)
 
 ---
 
