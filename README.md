@@ -33,6 +33,16 @@ Over the past decade I've led product strategy, P&L and growth for mobile and AA
 
 ## 🎮 Projects
 
+### Ludo Royale · The Prince of Nowhere
+
+[![Ludo Royale · The Prince of Nowhere](https://sakuralabs.vip/assets/prince-of-nowhere.jpg)](https://sakuralabs.vip/ludo-royale/play/)
+
+Aurelio needs a kingdom to enter the Royal Cup. Play Ludo with Elara, earn stars and build a court of your own. Play solo against bots. Progress saves in your browser.
+
+[▶ Play the story](https://sakuralabs.vip/ludo-royale/play/) · [Quick match](https://sakuralabs.vip/ludo-royale/play/?demo=quick) · [See gameplay](https://sakuralabs.vip/ludo-royale/gameplay/)
+
+---
+
 ### Ludo Royale
 
 [![Ludo Royale gameplay](https://sakuralabs.vip/assets/v44-gameplay-trailer.webp)](https://ludo-royale-bot-demo.vercel.app/)
